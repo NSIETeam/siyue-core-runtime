@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siyue-core"
+version = "1.0.0"
+description = "思跃统一后端：诊断站 / 错题打印站 / 教研室 共用一套库与一套接口"
+requires-python = ">=3.10"
+dependencies = ["psycopg[binary]>=3.2", "waitress>=3.0"]
+
+[project.scripts]
+siyue = "siyue.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
